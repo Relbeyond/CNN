@@ -1,0 +1,8 @@
+# 建议先按 https://pytorch.org/get-started/locally/ 安装匹配的 CUDA 版组合。
+# 以下为直接依赖，不是锁定版本的环境快照。
+torch>=2.0
+torchvision>=0.15
+torchsummary
+numpy
+matplotlib
+Pillow
