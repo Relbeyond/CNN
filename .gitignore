@@ -1,5 +1,6 @@
 # 数据集、模型权重和训练记录
 /dataset/
+/data/
 *.pth
 *.pt
 *.ckpt
